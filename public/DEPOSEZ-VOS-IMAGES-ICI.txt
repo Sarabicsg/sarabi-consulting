@@ -1,10 +1,18 @@
-Déposez dans ce dossier /public les fichiers suivants (noms exacts) :
+Images utilisées par le site (noms exacts) :
 
-  - logo-sarabi-blanc.png   → logo blanc (affiché sur fond bleu : footer)
-  - logo-sarabi-bleu.png    → logo bleu (affiché sur fond clair : header)
-  - symbole-sarabi.png      → symbole seul (lionne), utilisé dans la section d'ouverture
-  - photo-nalyssa.jpg       → photo professionnelle de la fondatrice (format portrait, ratio 4:5 conseillé)
+  ✔ logo-sarabi-bleu.png             → header (fond transparent)
+  ✔ logo-sarabi-blanc.png            → footer (fond transparent)
+  ✔ symbole-sarabi.png               → symbole seul, section d'ouverture
+  ✔ photo-nalyssa.jpg                → photo de la fondatrice (recadrée 4:5)
+  ✔ secteur-musique.jpg              → section « Nos secteurs »
+  ✔ secteur-sport.jpg                → section « Nos secteurs »
+  ✔ secteur-industries-creatives.jpg → section « Nos secteurs »
 
-Tant que ces fichiers sont absents, le site affiche automatiquement
-des espaces réservés élégants aux couleurs de la marque.
-Dès que vous les déposez, ils sont utilisés sans modifier le code.
+Toutes les images sont en place. Pour en remplacer une,
+écrasez simplement le fichier en conservant le même nom.
+
+Les fichiers suivants ne sont plus utilisés par le code et peuvent
+être supprimés si vous le souhaitez :
+  - "logo fond blanc.PNG", "logo fond bleu.PNG", "symbole.PNG",
+    "photo-nalyssa.PNG", "MUSIQUE.PNG", "SPORT-FOOTBALL.PNG",
+    "Industrie créative.PNG"
