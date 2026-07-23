@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ */
+/* Styles globaux — Sarabi Consulting                                  */
+/* ------------------------------------------------------------------ */
+
+:root {
+  --marine: #132469;
+  --dore: #ae8101;
+  --ivoire: #f7f4ec;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Décalage pour la navigation par ancres (hauteur du header fixe) */
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+body {
+  @apply bg-white text-marine antialiased;
+}
+
+/* Ligne fine dorée décorative */
+.ligne-doree {
+  @apply block h-px w-16 bg-dore;
+}
+
+/* Apparition douce au chargement (animation très légère) */
+@media (prefers-reduced-motion: no-preference) {
+  .apparition {
+    animation: apparition 0.8s ease-out both;
+  }
+  @keyframes apparition {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

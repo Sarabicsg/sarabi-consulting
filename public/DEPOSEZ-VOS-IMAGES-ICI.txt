@@ -1,0 +1,10 @@
+Déposez dans ce dossier /public les fichiers suivants (noms exacts) :
+
+  - logo-sarabi-blanc.png   → logo blanc (affiché sur fond bleu : footer)
+  - logo-sarabi-bleu.png    → logo bleu (affiché sur fond clair : header)
+  - symbole-sarabi.png      → symbole seul (lionne), utilisé dans la section d'ouverture
+  - photo-nalyssa.jpg       → photo professionnelle de la fondatrice (format portrait, ratio 4:5 conseillé)
+
+Tant que ces fichiers sont absents, le site affiche automatiquement
+des espaces réservés élégants aux couleurs de la marque.
+Dès que vous les déposez, ils sont utilisés sans modifier le code.
