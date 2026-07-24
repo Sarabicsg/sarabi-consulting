@@ -6,7 +6,7 @@
  */
 
 /** Lien Calendly pour la prise de rendez-vous (ouvert dans un nouvel onglet). */
-export const CALENDLY_URL = "https://calendly.com/VOTRE-LIEN";
+export const CALENDLY_URL = "https://calendly.com/sarabi-consulting/30min";
 
 /** Adresse e-mail de contact affichée sur le site. */
 export const CONTACT_EMAIL = "contact@sarabi-consulting.com";
