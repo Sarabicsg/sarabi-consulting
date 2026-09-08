@@ -1,46 +1,29 @@
-"use client";
-
-import { useState } from "react";
 import Image from "next/image";
 
 /**
- * Logo Sarabi Consulting avec repli élégant.
- * Affiche le fichier /public/logo-sarabi-blanc.png ou /public/logo-sarabi-bleu.png
- * s'il est présent ; sinon, un logotype typographique fidèle à la marque.
+ * Logo officiel Sarabi Consulting.
+ * Variante « bleu » sur fond clair, variante « blanc » sur fond bleu marine.
  */
 export default function LogoSarabi({
-  variante,
-  hauteur = 44,
+  variante = "bleu",
+  className = "h-11 w-auto",
+  priority = false,
 }: {
-  /** "blanc" sur fond bleu, "bleu" sur fond clair. */
-  variante: "blanc" | "bleu";
-  hauteur?: number;
+  variante?: "bleu" | "blanc";
+  className?: string;
+  priority?: boolean;
 }) {
-  const [absent, setAbsent] = useState(false);
-  const src = variante === "blanc" ? "/logo-sarabi-blanc.png" : "/logo-sarabi-bleu.png";
-  const couleur = variante === "blanc" ? "text-white" : "text-marine";
-
-  if (absent) {
-    // Repli typographique : logotype fidèle à l'identité de marque.
-    return (
-      <span className={`flex flex-col leading-none ${couleur}`}>
-        <span className="text-xl font-extrabold tracking-[0.18em]">SARABI</span>
-        <span className="mt-1 text-[0.6rem] font-medium tracking-[0.42em]">
-          CONSULTING
-        </span>
-      </span>
-    );
-  }
+  const src =
+    variante === "blanc" ? "/logo-sarabi-blanc.png" : "/logo-sarabi-bleu.png";
 
   return (
     <Image
       src={src}
       alt="Sarabi Consulting"
-      width={Math.round(hauteur * 3.2)}
-      height={hauteur}
-      className="h-11 w-auto"
-      priority
-      onError={() => setAbsent(true)}
+      width={420}
+      height={107}
+      className={className}
+      priority={priority}
     />
   );
 }

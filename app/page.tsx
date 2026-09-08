@@ -1,15 +1,13 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Expertise from "@/components/Expertise";
-import Secteurs from "@/components/Secteurs";
-import Approche from "@/components/Approche";
+import Methode from "@/components/Methode";
 import APropos from "@/components/APropos";
-import PourQui from "@/components/PourQui";
-import AppelAction from "@/components/AppelAction";
+import Cible from "@/components/Cible";
 import Footer from "@/components/Footer";
 
 /**
- * Landing page officielle de Sarabi Consulting (une seule page).
+ * Landing page Sarabi Consulting — quatre rubriques, une seule page.
  */
 export default function Accueil() {
   return (
@@ -18,11 +16,9 @@ export default function Accueil() {
       <main>
         <Hero />
         <Expertise />
-        <Secteurs />
-        <Approche />
+        <Methode />
         <APropos />
-        <PourQui />
-        <AppelAction />
+        <Cible />
       </main>
       <Footer />
     </>

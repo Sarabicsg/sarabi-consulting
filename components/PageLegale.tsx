@@ -17,7 +17,7 @@ export default function PageLegale({
       <header className="border-b border-marine/10 bg-white">
         <div className="mx-auto flex h-20 max-w-contenu items-center justify-between px-6">
           <Link href="/" aria-label="Retour à l'accueil">
-            <LogoSarabi variante="bleu" />
+            <LogoSarabi variante="bleu" className="h-10 w-auto" />
           </Link>
           <Link
             href="/"

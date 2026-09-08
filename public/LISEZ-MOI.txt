@@ -1,0 +1,26 @@
+Images utilisées par le site (noms exacts) :
+
+  logo-sarabi-blanc.png   → logo blanc, fond transparent (réserve)
+  logo-sarabi-bleu.png    → logo bleu, fond transparent (réserve)
+  symbole-sarabi.png      → symbole seul, filigrane du hero
+  nalyssa-portrait.jpg    → rubrique « Ce que je fais »
+  nalyssa-methode.jpg     → rubrique « Comment je travaille »
+
+Pour remplacer une image, écrasez le fichier en gardant le même nom.
+
+LOGOS DES ORGANISATIONS (rubrique « Qui je suis ») — facultatif
+---------------------------------------------------------------
+Les noms sont pour l'instant affichés en typographie sobre, car les
+logos officiels ne peuvent pas être recréés sans les fichiers sources.
+
+Pour afficher les vrais logos, créez un dossier /public/logos et déposez-y
+(de préférence en SVG monochrome ou PNG à fond transparent) :
+
+  logos/bosch.svg
+  logos/la-poste.svg
+  logos/veolia.svg
+  logos/cci.svg
+  logos/totalenergies.svg
+
+Ils s'afficheront automatiquement en monochrome discret, sans modifier
+le code. Vérifiez au préalable les conditions d'utilisation des marques.

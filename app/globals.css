@@ -4,13 +4,9 @@
 
 /* ------------------------------------------------------------------ */
 /* Styles globaux — Sarabi Consulting                                  */
+/* Typographie de marque : Montserrat (Bold pour les titres,           */
+/* Regular pour les textes).                                           */
 /* ------------------------------------------------------------------ */
-
-:root {
-  --marine: #132469;
-  --dore: #ae8101;
-  --ivoire: #f7f4ec;
-}
 
 html {
   scroll-behavior: smooth;
@@ -25,20 +21,47 @@ body {
   @apply bg-white text-marine antialiased;
 }
 
-/* Ligne fine dorée décorative */
-.ligne-doree {
-  @apply block h-px w-16 bg-dore;
+@layer components {
+  /* Surtitre de section : petites capitales espacées */
+  .surtitre {
+    @apply text-[0.68rem] font-semibold uppercase tracking-surtitre text-dore;
+  }
+
+  /* Titre de section — Montserrat Bold */
+  .titre-section {
+    @apply text-[1.95rem] font-bold leading-[1.18] tracking-[-0.015em] md:text-[2.6rem];
+  }
+
+  /* Ligne fine dorée décorative */
+  .ligne-doree {
+    @apply block h-px w-12 bg-dore;
+  }
+
+  /* Numérotation (offres, étapes) */
+  .numero {
+    @apply text-xl font-bold tracking-tight text-dore;
+  }
+
+  /* Bouton principal doré */
+  .bouton-dore {
+    @apply inline-block rounded-sm bg-dore px-7 py-3.5 text-center text-[0.82rem] font-semibold tracking-wide text-white transition-opacity hover:opacity-90;
+  }
+
+  /* Bouton secondaire contour fin */
+  .bouton-contour {
+    @apply inline-block rounded-sm border border-current px-7 py-3.5 text-center text-[0.82rem] font-semibold tracking-wide transition-colors;
+  }
 }
 
-/* Apparition douce au chargement (animation très légère) */
+/* Apparition douce, très légère (respecte les préférences système) */
 @media (prefers-reduced-motion: no-preference) {
   .apparition {
-    animation: apparition 0.8s ease-out both;
+    animation: apparition 0.7s ease-out both;
   }
   @keyframes apparition {
     from {
       opacity: 0;
-      transform: translateY(12px);
+      transform: translateY(10px);
     }
     to {
       opacity: 1;
